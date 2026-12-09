@@ -4,7 +4,7 @@
 This project provides a deep-dive analysis of Blinkit's sales performance, customer satisfaction, and inventory distribution. Following a formal business requirement process, I developed an interactive Power BI dashboard to track $1.20M in total sales, identifying key growth drivers across various outlet sizes, locations, and product categories.
 
 ## 🖼️ Dashboard Preview
-(https://github.com/suryawanshiatish23/Blinkit-Dashboard-Sales-Analyst/blob/main/Dashboard%20img.png?raw=true)
+<img width="1316" height="722" alt="image" src="https://github.com/user-attachments/assets/4028d04c-4e19-4d7b-b765-b585538d73b9" />
 
 ## 🎯 Business Requirements & KPIs
 Guided by the formal requirements outlined in `Blinkit_Business_Requirements.pptx`, the dashboard tracks the following primary metrics:
